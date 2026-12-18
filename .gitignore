@@ -4,3 +4,7 @@ dist/
 *.log
 .env
 site.env
+backend/data/
+*.db
+*.db-journal
+__pycache__/

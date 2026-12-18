@@ -41,3 +41,21 @@ motion" get a still logo.
 
 Use the full-size `logo.png` (372×512). The old 81×112 `mark.png` is too small and
 makes the logo look fuzzy.
+
+## Backend
+
+`backend/` is the Python (aiohttp) side: settings, database, sessions, prices and
+currencies, and the legal page templates.
+
+```
+cd backend
+pip install -r requirements.txt
+copy site.env.example site.env   # then fill in the keys
+```
+
+All keys (Discord, Stripe, Turnstile, bot) are read from `backend/site.env`, which is
+gitignored. Never commit real keys. The SQLite database lives in `backend/data/`,
+also gitignored.
+
+The repo has `core.py` and `db.py` only. The file that defines the routes and starts
+the server isn't on the server this was copied from, so add it here when you have it.
