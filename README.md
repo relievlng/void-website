@@ -29,7 +29,26 @@ Serve `dist/` from the backend (or any static host).
 
 - `discord`: Discord invite
 - `signin`: Discord sign-in (`/auth/discord`)
-- `checkout`: where plan buttons send people (`/pricing`)
+- `dashboard`: shown instead of "Sign in" once someone is signed in (`/dashboard`)
+
+## Pricing and Stripe checkout
+
+`src/pricing.js` builds the plan cards from the backend, the same way the old site did:
+
+- `GET /api/plans`: plans, features and prices (in cents) per term. The site shows
+  3 Months, 6 Months and Lifetime; edit `TERMS` to change that.
+- `GET /api/me`: whether the visitor is signed in. If not, "Sign in to buy" sends them
+  to `/auth/discord`.
+- `POST /api/codes/validate` with `{code, plan, term}`: discount codes (percent off,
+  amount off, or gift).
+- `POST /checkout` with `{plan, term, code}`: returns the Stripe checkout `url`, and the
+  page sends the buyer there.
+
+Invite-only plans, or plans with no price, get a Discord button instead. If
+`/api/plans` can't be reached, the plan cards written into `index.html` show instead.
+
+In `npm run dev`, these routes are proxied to the live site so real plans show up. Set
+`VOID_API=http://127.0.0.1:8090` to use a local backend instead (`vite.config.js`).
 
 ## The void logo
 

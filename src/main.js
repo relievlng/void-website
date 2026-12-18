@@ -3,12 +3,13 @@ import '@fontsource-variable/plus-jakarta-sans';
 import './style.css';
 import { mountParticleLogo } from './particle-logo.js';
 import { icons } from './icons.js';
+import { mountPricing } from './pricing.js';
 
 // Where the buttons go. Change these if the backend routes move.
 const LINKS = {
   discord: 'https://discord.gg/voidbyp',
   signin: '/auth/discord',
-  checkout: '/pricing',
+  dashboard: '/dashboard',
 };
 for (const a of document.querySelectorAll('a[data-link]')) {
   const href = LINKS[a.dataset.link];
@@ -23,6 +24,22 @@ for (const a of document.querySelectorAll('a[data-link]')) {
 for (const el of document.querySelectorAll('i.ico[data-ico]')) {
   el.outerHTML = icons[el.dataset.ico] || '';
 }
+
+// Plan cards: live plans, prices, discount codes and Stripe checkout from the backend.
+const plans = document.getElementById('plans');
+if (plans) mountPricing(plans, LINKS);
+
+// Signed in? Swap "Sign in" for "Dashboard".
+fetch('/api/me', { credentials: 'same-origin' })
+  .then((r) => (r.ok ? r.json() : null))
+  .then((me) => {
+    if (!me?.user) return;
+    for (const a of document.querySelectorAll('a[data-link="signin"]')) {
+      a.href = LINKS.dashboard;
+      a.lastChild.textContent = ' Dashboard';
+    }
+  })
+  .catch(() => {});
 
 // The void particle logo.
 const logo = document.getElementById('void-logo');
