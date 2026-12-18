@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Void | FiveM Bypass</title>
+  <meta name="description" content="Void removes the traces FiveM and checkers look for. Set up over AnyDesk in minutes. Stays clean on every check.">
+  <meta name="theme-color" content="#07050d">
+  <meta property="og:title" content="Void | FiveM Bypass">
+  <meta property="og:description" content="Void removes the traces FiveM and checkers look for. Set up over AnyDesk in minutes.">
+  <meta property="og:image" content="/og.png">
+  <link rel="icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+  <!-- Background: violet glow, two star layers, dot grid -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow"></div>
+    <div class="bg-stars bg-stars-far"></div>
+    <div class="bg-stars bg-stars-near"></div>
+    <div class="bg-dots"></div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="/"><img src="/logo.png" alt="" width="16" height="22"><span>Void</span></a>
+      <div class="nav-links">
+        <a href="#pricing">Products</a>
+        <a href="#why">Why Void</a>
+        <a href="#faq">FAQ</a>
+        <a href="#status">Status</a>
+        <a href="https://discord.gg/voidbyp" data-link="discord">Support</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn-light btn-sm" href="#pricing">Get Void <i class="ico" data-ico="arrow"></i></a>
+        <a class="btn btn-violet btn-sm" href="/auth/discord" data-link="signin"><i class="ico" data-ico="discord"></i> Sign in</a>
+      </div>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <a class="pill-status" href="#status"><span class="dot"></span>All systems operational</a>
+      <h1>The <span class="grad">FiveM bypass</span> <br>that actually works.</h1>
+      <p class="lede">Void removes the traces FiveM and checkers look for. <br>Set up over AnyDesk in minutes. Stays clean on every check.</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="#pricing">Get Void <i class="ico" data-ico="arrow"></i></a>
+        <a class="btn btn-ghost" href="https://discord.gg/voidbyp" data-link="discord"><i class="ico" data-ico="discord"></i> Join the Discord</a>
+      </div>
+      <ul class="chips">
+        <li><span class="chip-ico"><i class="ico" data-ico="eye-off"></i></span><div><b>Streamproof</b><small>Invisible on capture</small></div></li>
+        <li><span class="chip-ico"><i class="ico" data-ico="bolt"></i></span><div><b>Instant access</b><small>Key in your dash</small></div></li>
+        <li><span class="chip-ico"><i class="ico" data-ico="refresh"></i></span><div><b>Self-updating</b><small>No resets ever</small></div></li>
+        <li><span class="chip-ico"><i class="ico" data-ico="tag"></i></span><div><b>From $45 / month</b><small>Cancel anytime</small></div></li>
+      </ul>
+    </section>
+
+    <!-- The void: particle logo -->
+    <section class="void-stage" aria-label="Void logo">
+      <div class="void-logo" id="void-logo"></div>
+    </section>
+
+    <!-- Scanner status, shown as an app window -->
+    <section class="section" id="status">
+      <div class="window">
+        <div class="window-bar">
+          <span class="lights"><i></i><i></i><i></i></span>
+          <span class="window-title">void — scanner status</span>
+          <span class="badge-live"><span class="dot"></span>Updated today</span>
+        </div>
+        <div class="window-body">
+          <div class="window-head">
+            <p class="eyebrow">Scanner status</p>
+            <h2>Clean on every scanner.</h2>
+            <p class="muted">Every check we track, re-tested whenever a scanner updates.</p>
+          </div>
+          <ul class="scanners">
+            <li><span class="sc-name"><i class="ico" data-ico="scan"></i>Detec.ac</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Undetected</span></li>
+            <li><span class="sc-name"><i class="ico" data-ico="scan"></i>Echo.ac</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Undetected</span></li>
+            <li><span class="sc-name"><i class="ico" data-ico="scan"></i>Ocean.ac</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Undetected</span></li>
+            <li><span class="sc-name"><i class="ico" data-ico="scan"></i>Napse.ac</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Undetected</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">Plans</p>
+          <h2>Pick your <span class="grad">tier.</span></h2>
+        </div>
+        <p class="muted">No hidden fees. Cancel anytime.<br>Secure payments via Stripe.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <p class="plan-kicker">Tier 01 · Standard</p>
+          <h3>Public Bypass</h3>
+          <p class="plan-sub">Our public build delivers strong, reliable performance for everyday use.</p>
+          <div class="price"><span class="amt">$69</span><span class="per">/ 3 months</span></div>
+          <ul class="ticks">
+            <li>Windows 10 / 11 compatible</li>
+            <li>Fully streamproof: NVIDIA, AMD, Discord, OBS, AnyDesk</li>
+            <li>Taskbar and Alt Tab proof</li>
+            <li>Bypasses all scanners and checking tools</li>
+            <li>User friendly GUI</li>
+            <li>Anti AnyDesk / RustDesk / TeamViewer</li>
+            <li>Destruction in under a second</li>
+          </ul>
+          <a class="btn btn-light btn-block" href="/pricing" data-link="checkout">Choose Public <i class="ico" data-ico="arrow"></i></a>
+        </article>
+
+        <article class="plan plan-hot">
+          <p class="plan-kicker">Tier 02 · Invite only <span class="badge">Private</span></p>
+          <h3>Private Bypass</h3>
+          <p class="plan-sub">Reserved for trusted, vetted users. Access is granted through existing private members or staff.</p>
+          <div class="price"><span class="amt">$128</span><span class="per">/ 3 months</span></div>
+          <ul class="ticks">
+            <li>Everything in Public</li>
+            <li>Advanced exclusive features not in the public build</li>
+            <li>Strictly limited user base</li>
+            <li>Windows 10 / 11 compatible</li>
+            <li>Fully streamproof: NVIDIA, AMD, Discord, OBS, AnyDesk</li>
+            <li>Destruction in under a second</li>
+          </ul>
+          <a class="btn btn-violet btn-block" href="https://discord.gg/voidbyp" data-link="discord">Apply on Discord <i class="ico" data-ico="arrow"></i></a>
+        </article>
+
+        <article class="plan">
+          <p class="plan-kicker">Tier 03 · For teams</p>
+          <h3>Group Build</h3>
+          <p class="plan-sub">One build price covers the whole group setup. Add extra slots whenever you need them.</p>
+          <div class="price"><span class="amt">$221</span><span class="per">one-time</span></div>
+          <ul class="ticks">
+            <li>One build for the whole group</li>
+            <li>Extra slots whenever you need them</li>
+            <li>Windows 10 / 11 compatible</li>
+            <li>Fully streamproof: NVIDIA, AMD, Discord, OBS, AnyDesk</li>
+            <li>Bypasses all scanners and checking tools</li>
+            <li>Destruction in under a second</li>
+          </ul>
+          <a class="btn btn-light btn-block" href="/pricing" data-link="checkout">Choose Group <i class="ico" data-ico="arrow"></i></a>
+        </article>
+      </div>
+      <p class="fine">Prices in USD · Payments processed securely by Stripe</p>
+    </section>
+
+    <!-- Why Void -->
+    <section class="section" id="why">
+      <div class="section-head split">
+        <div>
+          <p class="eyebrow">Why Void</p>
+          <h2>What you're <span class="grad">actually getting.</span></h2>
+        </div>
+        <p class="muted">No add-ons, no tickets, no resets.<br>Everything below comes with every plan.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card span-2">
+          <span class="card-ico"><i class="ico" data-ico="shield"></i></span>
+          <h3>Clean on every check</h3>
+          <p>Scanners come back empty. Deep dives too. We stop the traces before they get written, not after.</p>
+          <div class="rows rows-2">
+            <div class="row"><span>Scanners</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Clean</span></div>
+            <div class="row"><span>Manual checks</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Clean</span></div>
+            <div class="row"><span>Deep dive</span><span class="tag tag-ok"><i class="ico" data-ico="check"></i>Clean</span></div>
+            <div class="row"><span>Traces left</span><span class="tag tag-dim">None</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-ico"><i class="ico" data-ico="eye-off"></i></span>
+          <h3>Fully streamproof</h3>
+          <p>NVIDIA, OBS, Discord, AnyDesk. None of them pick up the overlay.</p>
+          <div class="rows">
+            <div class="row"><span>NVIDIA ShadowPlay</span><span class="tag tag-violet">Hidden</span></div>
+            <div class="row"><span>OBS recording</span><span class="tag tag-violet">Hidden</span></div>
+            <div class="row"><span>Discord screen share</span><span class="tag tag-violet">Hidden</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-ico"><i class="ico" data-ico="box"></i></span>
+          <h3>Everything built in</h3>
+          <p>Force crash, force freeze, one click. No switching between tools, no extra setup.</p>
+          <div class="pills"><span>Force crash</span><span>Force freeze</span><span>One click</span></div>
+        </article>
+
+        <article class="card">
+          <span class="card-ico"><i class="ico" data-ico="refresh"></i></span>
+          <h3>Updates itself</h3>
+          <p>When something changes, we patch it. No reinstalls, no resets, no opening a ticket.</p>
+          <div class="rows">
+            <div class="row"><span><span class="dot"></span>Scanner patch</span><span class="mono">Same day</span></div>
+            <div class="row"><span><span class="dot dot-dim"></span>PC reset needed</span><span class="mono">Never</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-ico"><i class="ico" data-ico="monitor"></i></span>
+          <h3>We set it up with you</h3>
+          <p>Install happens over AnyDesk. You watch, we do it. Usually done in under 15 minutes.</p>
+          <div class="timeline">
+            <span><b>0:00</b>Connect</span><span><b>0:05</b>Install</span><span><b>0:12</b>Done</span>
+          </div>
+        </article>
+
+        <article class="card span-3 card-wide">
+          <div>
+            <span class="card-ico"><i class="ico" data-ico="bolt"></i></span>
+            <h3>Instant delivery</h3>
+            <p>Pay, get your key. It hits the dashboard the second payment clears. No ticket, no wait.</p>
+          </div>
+          <div class="keybox">
+            <span class="muted">Your key</span>
+            <code>VOID-••••-••••-••••</code>
+            <span class="tag tag-ok"><i class="ico" data-ico="check"></i>Delivered</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-narrow" id="faq">
+      <div class="section-head center">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common <span class="grad">questions.</span></h2>
+      </div>
+      <div class="faq">
+        <details><summary><span class="n">01</span>What does Void actually do?<i></i></summary><p>Removes what FiveM and anti-cheat scanners track. Manual checks, deep dives, scanner sweeps all come back clean.</p></details>
+        <details><summary><span class="n">02</span>Is it streamproof?<i></i></summary><p>NVIDIA, OBS, Discord, AnyDesk: none of them see the overlay. You can stream while it's running.</p></details>
+        <details><summary><span class="n">03</span>How fast do I get access?<i></i></summary><p>The second you pay. Your key goes straight to your dashboard. Sign in with Discord to see it. No ticket, no waiting around.</p></details>
+        <details><summary><span class="n">04</span>Do I need to reset my PC?<i></i></summary><p>No. Void patches itself when things change. We've never had to tell a customer to wipe.</p></details>
+        <details><summary><span class="n">05</span>What scanners does it bypass?<i></i></summary><p>Detec.ac, Echo.ac, Ocean.ac, Napse.ac and the rest. We push updates the same day new checks drop.</p></details>
+        <details><summary><span class="n">06</span>What are the system requirements?<i></i></summary><p>Windows 10 or Windows 11. No other requirements.</p></details>
+        <details><summary><span class="n">07</span>What is the Private Bypass?<i></i></summary><p>An invite-only tier with advanced features and a strictly limited user base. Access is granted through existing private members or staff on our Discord.</p></details>
+        <details><summary><span class="n">08</span>Can I get a refund?<i></i></summary><p>Digital licenses are generally non-refundable once delivered. See our <a href="/legal/refunds">Refund Policy</a> for the full details.</p></details>
+        <details><summary><span class="n">09</span>How do I get support?<i></i></summary><p>Join our <a href="https://discord.gg/voidbyp" data-link="discord">Discord</a> and open a ticket. We usually reply within a few hours.</p></details>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="cta">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <p class="eyebrow">Get started</p>
+        <h2>Ready to <span class="grad">run clean?</span></h2>
+        <p class="muted">Pick a plan. Your key's in your dash in seconds.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#pricing">Get Void <i class="ico" data-ico="arrow"></i></a>
+          <a class="btn btn-ghost" href="https://discord.gg/voidbyp" data-link="discord"><i class="ico" data-ico="discord"></i> Join the Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/logo.png" alt="" width="16" height="22"><span>Void</span></a>
+        <p class="muted">The FiveM bypass that actually works. Set up with you over AnyDesk, updated automatically.</p>
+        <a class="pill-status small" href="#status"><span class="dot"></span>All systems operational</a>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="/">Home</a><a href="#pricing">Plans</a><a href="#status">Status</a><a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <a href="https://discord.gg/voidbyp" data-link="discord">Discord</a><a href="https://discord.gg/voidbyp" data-link="discord">Support tickets</a><a href="/auth/discord" data-link="signin">Dashboard</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="/legal/terms">Terms of Service</a><a href="/legal/privacy">Privacy Policy</a><a href="/legal/refunds">Refund Policy</a>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Void. Independent software, not affiliated with any game publisher or platform.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
